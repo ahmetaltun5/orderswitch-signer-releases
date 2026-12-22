@@ -1,13 +1,13 @@
 {
   "schema": "orderswitch-signer-release/v1",
-  "version": "2.1.0",
-  "sequence": 2,
+  "version": "2.1.1",
+  "sequence": 3,
   "origin": "https://imza.finanza.com.tr",
-  "createdAt": "2026-12-22T12:13:23.000Z",
+  "createdAt": "2026-12-22T13:18:34.000Z",
   "notBefore": null,
-  "supersedes": "e6c4ea8dd2a39cbc0b93d1664d5765bdd90c92f2cd9c9450255b213b133a5d5f",
+  "supersedes": "c5e907355cdb246655602f4cbafa7ed690cd01fc5fffdc6681a7e82e0ef42869",
   "build": {
-    "gitCommit": "7ed05e76fc19aa56c3f7630c850464481de83447",
+    "gitCommit": "b8d22034a27be1f83ef185ad6841003604c0768d",
     "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
     "wasmBindgen": "0.2.130",
     "wasmContainerImage": "rust:1.100.0-slim@sha256:24516ae4487ab804e3db145c93f7240e58e225587ab9b7c62ea31a218727bf67",
@@ -37,7 +37,7 @@
     "popup/os_wasm_bg.wasm": "13e596f628ce147bcf6f3513a50e93a67289fce01f4158a6088e0dfd44a05f4a"
   },
   "files": {
-    "./assets/frame-HTgZDdE3.js": "b823d36d12ebeda724069a1e4487f55e1390adceaf512e6d90201724ebec95c5",
+    "./assets/frame-BzVn4Gel.js": "b841912160396cdf9c174026827a3870b62f95bed94f1b0e7cc4236b0689db47",
     "./assets/index-CyX-MXGV.js": "3170ef2ea55f7dfc3f8ecc931dc5111bedc275e563bc039aa1120e50ea58d712",
     "./assets/os-wasm-frame-4d47b22720e15720.wasm": "4d47b22720e15720020973aa3fd5ff1128cb45e95ae4125bbadbb2bd4a37ffc1",
     "./assets/os-wasm-popup-13e596f628ce147b.wasm": "13e596f628ce147bcf6f3513a50e93a67289fce01f4158a6088e0dfd44a05f4a",
@@ -47,7 +47,7 @@
     "./fonts/OFL.txt": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
     "./fonts/inter-latin-ext-wght-normal.woff2": "34b9c504cab7a73e37b746343a449132e56cf7b5481af2cb81dc74dcff25c956",
     "./fonts/inter-latin-wght-normal.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
-    "./frame.html": "fff7debe76d3dc63cd2205be4a60efeb15bcda2275a96fc84d3183b5a35bc97e",
+    "./frame.html": "f4bf4b41fde3b5a0e9c756acfb7927cf4acf78703dcd6efb5893173888a1b144",
     "./pkce-callback.html": "a33b76046a98a5a15c48cbbe26d60b7a007e09c9a2e7609bea88534083ccdb21",
     "./popup-worker.js": "c72cb1479c2cba7905ad590eaaf781462a6f7b7ba5db7715175c0123f90e8bf9",
     "./popup.html": "8c50fff51cf82d3c8095a4cdd9c1bfde124bfca673036ab1ceeaed6d241dadb3"
