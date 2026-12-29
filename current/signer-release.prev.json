@@ -1,13 +1,13 @@
 {
   "schema": "orderswitch-signer-release/v1",
-  "version": "2.2.0",
-  "sequence": 11,
+  "version": "2.2.1",
+  "sequence": 12,
   "origin": "https://imza.finanza.com.tr",
-  "createdAt": "2026-12-29T09:46:52.000Z",
+  "createdAt": "2026-12-29T11:19:35.000Z",
   "notBefore": null,
-  "supersedes": "da1224de7fb629b1b01747a9558cebadc2bd4442da766a2455f7d1273ab7f72f",
+  "supersedes": "2aed6a1e311132be49bf97402179419c47315bab44213557a7a0243c91eb20c2",
   "build": {
-    "gitCommit": "715d73d8708bbbad5c6f98952cb9cedd1650b1b5",
+    "gitCommit": "673a3b72d2951f808ec9a9ee2446acd9eb0f5840",
     "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
     "wasmBindgen": "0.2.130",
     "wasmContainerImage": "rust:1.100.0-slim@sha256:24516ae4487ab804e3db145c93f7240e58e225587ab9b7c62ea31a218727bf67",
@@ -38,7 +38,7 @@
     "popup/os_wasm_bg.wasm": "e8e915bc48d4104ac0235d5d5ac5fe88bddfdbbd672b653e8a2da43212a5911c"
   },
   "files": {
-    "./assets/frame-C_rbRAAi.js": "3f6bf15a8df3576869dbde5e8d6e475badbbd95609bd6ac7541b429c4b3edf5e",
+    "./assets/frame-OqCbaque.js": "9a58156ad0329d1be4fa7a55c35649f575e0a60f27c263c7074b1fdb1567698e",
     "./assets/index-B_7QVSjr.js": "00651bda55d9f4ca534ac4fda49e97b6bdf4a6125b4a6f47368f1b7f934ebddc",
     "./assets/os-wasm-frame-e03ce9c5fc98c9a6.wasm": "e03ce9c5fc98c9a675d7ce7988bd869be249d01bc3e0a3c2df379d4d3963a5c2",
     "./assets/os-wasm-popup-e8e915bc48d4104a.wasm": "e8e915bc48d4104ac0235d5d5ac5fe88bddfdbbd672b653e8a2da43212a5911c",
@@ -48,7 +48,7 @@
     "./fonts/OFL.txt": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
     "./fonts/inter-latin-ext-wght-normal.woff2": "34b9c504cab7a73e37b746343a449132e56cf7b5481af2cb81dc74dcff25c956",
     "./fonts/inter-latin-wght-normal.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
-    "./frame.html": "88ad74fe0e786e9afcc1664940c32d7f81d3187c294871cd6f267b09069ae9b8",
+    "./frame.html": "44a6856aa09cceb8835a9f5cb4876d5272adc449ed105b3f5bd67602ee559b0b",
     "./pkce-callback.html": "c82a8809f5f1ad630eb30a6c25d7d61fa8e0c724baeaf5b38675605d184e6829",
     "./popup-worker.js": "77c7d2444238e1335f319bb07abc534cdcdde4f2f66bc1a29f90f27f717b19ff",
     "./popup.html": "e5061ba294437a852a02d391a8315de41f53bbe7e8a36ee411efe74c8704c51a"

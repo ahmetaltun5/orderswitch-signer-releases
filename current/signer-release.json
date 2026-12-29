@@ -1,13 +1,13 @@
 {
   "schema": "orderswitch-signer-release/v1",
-  "version": "2.2.1",
-  "sequence": 12,
+  "version": "2.3.0",
+  "sequence": 13,
   "origin": "https://imza.finanza.com.tr",
-  "createdAt": "2026-12-29T11:19:35.000Z",
+  "createdAt": "2026-12-29T13:21:57.000Z",
   "notBefore": null,
-  "supersedes": "2aed6a1e311132be49bf97402179419c47315bab44213557a7a0243c91eb20c2",
+  "supersedes": "12febdbe45f730ee6984bdebbac19c8af5b08924d256cc4c1abec176690b6ea3",
   "build": {
-    "gitCommit": "673a3b72d2951f808ec9a9ee2446acd9eb0f5840",
+    "gitCommit": "4b86c3c2904ad92351e7d838636f76576b1dd856",
     "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
     "wasmBindgen": "0.2.130",
     "wasmContainerImage": "rust:1.100.0-slim@sha256:24516ae4487ab804e3db145c93f7240e58e225587ab9b7c62ea31a218727bf67",
@@ -19,7 +19,7 @@
       "pnpm-lock.yaml": "4ae60acb5bab120498f65f89a95105e6db4ad71f3906545be3089a37c4f98d57",
       "crates/os-wasm/Cargo.lock": "543c37ed9a40f5c0a28b496587f5cf3592660e60e0649cb17b75d292d6d6a6ed"
     },
-    "wasmSumsSha256": "4291985e04cbbedd14db36a894b926568e67345400e85b6362f6c133bd45050b",
+    "wasmSumsSha256": "d2e572b7b28fe41df488f69119d29d7995c7a9fe76a62d31fa66d31a85df0041",
     "headersSha256": "b27c8d533d75a6d8c8b4309bc98932f3fe38915e883765aba3a3157f15fcf091",
     "buildArgs": {
       "APP_ORIGIN": "https://app.finanza.com.tr",
@@ -32,25 +32,25 @@
   },
   "headers": "/*\n  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://api-futures.kucoin.com https://api.bitget.com https://api.bybit.com https://api.coinbase.com https://api.cointr.com https://api.gateio.ws https://api.hyperliquid.xyz https://api.kraken.com https://api.kucoin.com https://api.paribu.com https://www.okx.com wss://ws-api.binance.com wss://ws-fapi.binance.com https://relay.finanza.com.tr; img-src 'none'; font-src 'self'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'; frame-ancestors https://app.finanza.com.tr\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  Cross-Origin-Resource-Policy: same-origin\n  Cross-Origin-Opener-Policy: same-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), clipboard-read=(), clipboard-write=(self)\n  Cache-Control: no-store\n/frame\n  Content-Security-Policy: default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; connect-src 'self' https://api-futures.kucoin.com https://api.bitget.com https://api.bybit.com https://api.coinbase.com https://api.cointr.com https://api.gateio.ws https://api.hyperliquid.xyz https://api.kraken.com https://api.kucoin.com https://api.paribu.com https://www.okx.com wss://ws-api.binance.com wss://ws-fapi.binance.com https://relay.finanza.com.tr https://app.finanza.com.tr https://sync.finanza.com.tr; img-src 'none'; font-src 'self'; object-src 'none'; frame-src 'none'; manifest-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'; frame-ancestors https://app.finanza.com.tr\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  Cross-Origin-Resource-Policy: same-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), bluetooth=(), clipboard-read=(), clipboard-write=(self), publickey-credentials-get=(), publickey-credentials-create=()\n  Cache-Control: no-store\n/popup\n  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; img-src 'none'; font-src 'self'; object-src 'none'; frame-src 'none'; manifest-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self'; require-trusted-types-for 'script'; trusted-types os-worker; frame-ancestors 'none'\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  Cross-Origin-Resource-Policy: same-origin\n  X-Frame-Options: DENY\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), bluetooth=(), clipboard-read=(), clipboard-write=(self), publickey-credentials-get=(self), publickey-credentials-create=(self)\n  Cache-Control: no-store\n/popup-worker.js\n  Content-Security-Policy: default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; worker-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  Cross-Origin-Resource-Policy: same-origin\n  Cache-Control: no-store\n/pkce-callback\n  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; img-src 'none'; font-src 'self'; object-src 'none'; frame-src 'none'; manifest-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'; frame-ancestors 'none'\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  Cross-Origin-Resource-Policy: same-origin\n  X-Frame-Options: DENY\n  Cross-Origin-Opener-Policy: same-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), bluetooth=(), clipboard-read=(), clipboard-write=(), publickey-credentials-get=(), publickey-credentials-create=()\n  Cache-Control: no-store\n/assets/*\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  Cross-Origin-Resource-Policy: same-origin\n  Cache-Control: public, max-age=31536000, immutable\n",
   "wasm": {
-    "frame/os_wasm.js": "f6684c3c323e93e59775a4aac5a5c4aa2064a3b5bfec401abf126ce76c102f25",
-    "frame/os_wasm_bg.wasm": "e03ce9c5fc98c9a675d7ce7988bd869be249d01bc3e0a3c2df379d4d3963a5c2",
+    "frame/os_wasm.js": "af7d7b8e22179b41dc9053b4101c774ead6a8f1fa771eddf1f616977a63aed44",
+    "frame/os_wasm_bg.wasm": "30eb91b4a5cf1268c44a99900292f3cf6ca405aa4339b1fc9771399390c6597a",
     "popup/os_wasm.js": "adb49d68716d4c9b0d2d2f112bea905d0077973459f88517f915d30cd409c902",
-    "popup/os_wasm_bg.wasm": "e8e915bc48d4104ac0235d5d5ac5fe88bddfdbbd672b653e8a2da43212a5911c"
+    "popup/os_wasm_bg.wasm": "df6de35fc1d8ac8284cba0ad41f5eb39fc421a8e0264f5f0cdda8df32686009b"
   },
   "files": {
-    "./assets/frame-OqCbaque.js": "9a58156ad0329d1be4fa7a55c35649f575e0a60f27c263c7074b1fdb1567698e",
+    "./assets/frame-CKZFL675.js": "96c77844d61afef87a281c2120ecd6c54f3b00e00a860b9e19822220a3fe992e",
     "./assets/index-B_7QVSjr.js": "00651bda55d9f4ca534ac4fda49e97b6bdf4a6125b4a6f47368f1b7f934ebddc",
-    "./assets/os-wasm-frame-e03ce9c5fc98c9a6.wasm": "e03ce9c5fc98c9a675d7ce7988bd869be249d01bc3e0a3c2df379d4d3963a5c2",
-    "./assets/os-wasm-popup-e8e915bc48d4104a.wasm": "e8e915bc48d4104ac0235d5d5ac5fe88bddfdbbd672b653e8a2da43212a5911c",
+    "./assets/os-wasm-frame-30eb91b4a5cf1268.wasm": "30eb91b4a5cf1268c44a99900292f3cf6ca405aa4339b1fc9771399390c6597a",
+    "./assets/os-wasm-popup-df6de35fc1d8ac82.wasm": "df6de35fc1d8ac8284cba0ad41f5eb39fc421a8e0264f5f0cdda8df32686009b",
     "./assets/pkce-callback-9-sfAM4R.js": "e791faa3dca07fab44b978846dbdde06475e300d0dc35d94282bbfc40da05fb9",
     "./assets/popup-DNOPS55o.js": "9fb88af70d00f988e142c9f6fa1891389a9ac679be50b21044909f0ad6bd5e4b",
     "./assets/styles-DenjA007.css": "a7886bb8f7d7a2c00c3fa547277d4864ee89fade20d5517d48c04098304b1951",
     "./fonts/OFL.txt": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
     "./fonts/inter-latin-ext-wght-normal.woff2": "34b9c504cab7a73e37b746343a449132e56cf7b5481af2cb81dc74dcff25c956",
     "./fonts/inter-latin-wght-normal.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
-    "./frame.html": "44a6856aa09cceb8835a9f5cb4876d5272adc449ed105b3f5bd67602ee559b0b",
+    "./frame.html": "92bbe2c4d0572fdc937a766fa58a35fea1fce84c74dfab13fb8d7846f8e7efef",
     "./pkce-callback.html": "c82a8809f5f1ad630eb30a6c25d7d61fa8e0c724baeaf5b38675605d184e6829",
-    "./popup-worker.js": "77c7d2444238e1335f319bb07abc534cdcdde4f2f66bc1a29f90f27f717b19ff",
+    "./popup-worker.js": "782f4bf6b698407941d3d625960078737af5218354549774c5bc729982d9369a",
     "./popup.html": "e5061ba294437a852a02d391a8315de41f53bbe7e8a36ee411efe74c8704c51a"
   }
 }
