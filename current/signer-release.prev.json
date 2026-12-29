@@ -1,13 +1,13 @@
 {
   "schema": "orderswitch-signer-release/v1",
-  "version": "2.1.7",
-  "sequence": 9,
+  "version": "2.1.8",
+  "sequence": 10,
   "origin": "https://imza.finanza.com.tr",
-  "createdAt": "2026-12-24T16:45:04.000Z",
+  "createdAt": "2026-12-25T06:26:01.000Z",
   "notBefore": null,
-  "supersedes": "c6942163f838dd18744f20c11c57eb9c2847d8693acac2c28de4b628d2f2e8b3",
+  "supersedes": "f2798cc5e10988faa42988be13b51019645c492199c963e9deffd8ca541b81fe",
   "build": {
-    "gitCommit": "c824418ec7deee1a0b871f1695b97664699ff3d1",
+    "gitCommit": "765edad1e6d9630e221387a931822a2d0e9669a5",
     "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
     "wasmBindgen": "0.2.130",
     "wasmContainerImage": "rust:1.100.0-slim@sha256:24516ae4487ab804e3db145c93f7240e58e225587ab9b7c62ea31a218727bf67",
@@ -25,6 +25,7 @@
       "APP_ORIGIN": "https://app.finanza.com.tr",
       "RELAY_ORIGIN": "https://relay.finanza.com.tr",
       "ACCOUNT_ORIGIN": "https://app.finanza.com.tr",
+      "SELF_ORIGIN": "https://imza.finanza.com.tr",
       "HSTS_PRELOAD": "0",
       "SYNC_ORIGIN": "https://sync.finanza.com.tr"
     }
@@ -37,19 +38,19 @@
     "popup/os_wasm_bg.wasm": "e8e915bc48d4104ac0235d5d5ac5fe88bddfdbbd672b653e8a2da43212a5911c"
   },
   "files": {
-    "./assets/frame-CKGy-D8b.js": "c6d092d81739e70b9f45049b1e1e18a161acfe70e4db871707fb990f3a06b693",
-    "./assets/index-CsCEZOXq.js": "8d3331677b2b2ec4feb7efcc2b6624e27c224dc8c35c1151fd60d4090fda36d2",
+    "./assets/frame-TbVL-Eyy.js": "7a319dde0ee066babfe58fe46478c97b0fd5d21d7cb5f38e8b9a8a33963670d8",
+    "./assets/index-CIni2lxJ.js": "8bfc9db904a7b1c92805f102d575df44ff1fe120c6b174c31d3649ffbe404d57",
     "./assets/os-wasm-frame-e242971272ca90ec.wasm": "e242971272ca90ecbe9c1e0733b73884eeb6a8333ec5f5a6bb5bd69634540a49",
     "./assets/os-wasm-popup-e8e915bc48d4104a.wasm": "e8e915bc48d4104ac0235d5d5ac5fe88bddfdbbd672b653e8a2da43212a5911c",
     "./assets/pkce-callback-qGqZ9WG6.js": "e791faa3dca07fab44b978846dbdde06475e300d0dc35d94282bbfc40da05fb9",
-    "./assets/popup-DEpMLsLw.js": "f438329698255c03b911943034d2d3d3c3e268a5bb7df5df65478abe45c9a63c",
+    "./assets/popup-C4ezQLR0.js": "9dfe1389e1d908c4a4a8baed8c570ae23708abd9e47459759a8f8359e81a65b8",
     "./assets/styles-CJyrg5hT.css": "419fee315ecb9b392a2dd5b79617dd473908e69266be664cadc434ec50d01696",
     "./fonts/OFL.txt": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
     "./fonts/inter-latin-ext-wght-normal.woff2": "34b9c504cab7a73e37b746343a449132e56cf7b5481af2cb81dc74dcff25c956",
     "./fonts/inter-latin-wght-normal.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
-    "./frame.html": "91598c052be3dfc90d65ab76cb47f3cc8f7adff7d0fed375d9182e149c97271b",
+    "./frame.html": "eee3d99fb6f0dd27ab5a590e63983375556b67e3b56c6529c5ec5fe5842c6cf8",
     "./pkce-callback.html": "de61e4b0b548a9e2881c947df985518b0d8c21845753bbbf2d79ddb437193550",
     "./popup-worker.js": "12363a50a9328217e5fc4df1969298012600ce1ae036da1b9eeb79ccae0a0e7d",
-    "./popup.html": "31b05dd52096b084fc5aff1a5e513f443b20280f97bb4d1d691ce15aa277aebf"
+    "./popup.html": "950887743f3e20a8ae061467f5e529afebc46a646825c6b8cbeb95eae15bad02"
   }
 }
